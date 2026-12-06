@@ -24,10 +24,10 @@
 ## Commit and publication
 
 - [x] Changes are confined to QA/local verification documentation and its synthetic screenshots/test results; application source is unchanged.
-- [ ] Review the staged paths and diff before committing.
-- [ ] Commit on `main`: record the commit hash after commit.
-- [ ] Push only to `origin main`, without force.
-- [ ] Recheck GitHub branch, source tree and README after the push.
+- [x] Reviewed the staged paths and diff; only the report/checklist/evidence files were included.
+- [x] Release content commit on `main`: `fa89f01a86ff04bf0ac6e658cc025c1ba435e293` (`Add QA and local verification evidence`).
+- [x] Pushed to `origin main` as a fast-forward; no force push.
+- [x] Fetched GitHub `main` after the push and verified it matched the release commit. The remote tree contains root `README.md`, `backend/`, `frontend/`, `database/`, `api-management/`, and the release files; no mode-160000 entries were present.
 
 ## Expected published additions
 
