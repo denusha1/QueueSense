@@ -1,0 +1,40 @@
+✔ Admin workspace, reports and queue lifecycle (10985.037416ms)
+ℹ Page passed: analytics
+Page passed: departments
+Page passed: workload
+Page passed: peaks
+Page passed: models
+Page passed: simulation
+Page passed: alerts
+Page passed: import
+Page passed: reports
+Page passed: admin
+Page passed: audit
+Page passed: staff
+Page passed: board
+Page passed: live
+Page passed: checkin
+PASS: 15 product views, check-in-to-completion through UI, patient page, simulation, CSV validation, CSV/PDF downloads and responsive layouts.
+✔ Appointments and arrivals (5119.092541ms)
+ℹ Server-pushed queue arrival visible in 129 ms
+PASS: slot publication, capacity, booking QR, anonymous idempotent arrivals, two-client queue and patient pushes, walk-in QR, revocation and responsive layouts.
+✔ Priority queue and private live tracking (4353.837375ms)
+ℹ PASS: authorized priority check-in, tracking QR/copy, live priority order, missed/called/in-service/completed states, private live updates, AI snapshots/actual comparisons and mobile layouts.
+✔ Scheduling and capacity planning (3547.553833ms)
+ℹ PASS: doctor profile editing and matching, overload suggestions, patient doctor options, sparse/full forecasts, staffing scenario comparison, requirement-aware check-in, role boundaries and mobile layouts.
+✔ Operational analytics and reports (5973.357375ms)
+ℹ PASS: private patient entry and live pushes, role boundaries, recommendations, observed prediction charts, 8 report types × 2 formats, audit context and mobile layouts.
+✔ API proxy errors and access checks (460.864417ms)
+ℹ PASS: proxy-generated and upstream API errors preserve request correlation and redact input.
+✔ JWT cookie rotation and logout (1366.924625ms)
+ℹ PASS: JWT staff cookies, renewal after missing access cookie, and logout through Next.js.
+✔ Reception, assigned doctor and patient tracking (2945.569875ms)
+ℹ PASS: Reception registration and queue, assigned doctor service, private patient tracking, and role enforcement.
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 34837.167375

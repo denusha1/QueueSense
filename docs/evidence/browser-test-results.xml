@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testcase name="Admin workspace, reports and queue lifecycle" time="10.985037" classname="test" file="frontend/tests/suite.test.cjs"/>
+	<!-- Page passed: analytics
+Page passed: departments
+Page passed: workload
+Page passed: peaks
+Page passed: models
+Page passed: simulation
+Page passed: alerts
+Page passed: import
+Page passed: reports
+Page passed: admin
+Page passed: audit
+Page passed: staff
+Page passed: board
+Page passed: live
+Page passed: checkin
+PASS: 15 product views, check-in-to-completion through UI, patient page, simulation, CSV validation, CSV/PDF downloads and responsive layouts. -->
+	<testcase name="Appointments and arrivals" time="5.119093" classname="test" file="frontend/tests/suite.test.cjs"/>
+	<!-- Server-pushed queue arrival visible in 129 ms
+PASS: slot publication, capacity, booking QR, anonymous idempotent arrivals, two-client queue and patient pushes, walk-in QR, revocation and responsive layouts. -->
+	<testcase name="Priority queue and private live tracking" time="4.353837" classname="test" file="frontend/tests/suite.test.cjs"/>
+	<!-- PASS: authorized priority check-in, tracking QR/copy, live priority order, missed/called/in-service/completed states, private live updates, AI snapshots/actual comparisons and mobile layouts. -->
+	<testcase name="Scheduling and capacity planning" time="3.547554" classname="test" file="frontend/tests/suite.test.cjs"/>
+	<!-- PASS: doctor profile editing and matching, overload suggestions, patient doctor options, sparse/full forecasts, staffing scenario comparison, requirement-aware check-in, role boundaries and mobile layouts. -->
+	<testcase name="Operational analytics and reports" time="5.973357" classname="test" file="frontend/tests/suite.test.cjs"/>
+	<!-- PASS: private patient entry and live pushes, role boundaries, recommendations, observed prediction charts, 8 report types × 2 formats, audit context and mobile layouts. -->
+	<testcase name="API proxy errors and access checks" time="0.460864" classname="test" file="frontend/tests/suite.test.cjs"/>
+	<!-- PASS: proxy-generated and upstream API errors preserve request correlation and redact input. -->
+	<testcase name="JWT cookie rotation and logout" time="1.366925" classname="test" file="frontend/tests/suite.test.cjs"/>
+	<!-- PASS: JWT staff cookies, renewal after missing access cookie, and logout through Next.js. -->
+	<testcase name="Reception, assigned doctor and patient tracking" time="2.945570" classname="test" file="frontend/tests/suite.test.cjs"/>
+	<!-- PASS: Reception registration and queue, assigned doctor service, private patient tracking, and role enforcement. -->
+	<!-- tests 8 -->
+	<!-- suites 0 -->
+	<!-- pass 8 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 34837.167375 -->
+</testsuites>
